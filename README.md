@@ -28,7 +28,7 @@ backgrounds the same way as the rest of the series (see [More themes like this](
 
 ## Install
 
-It's in Omarchy's [theme gallery](https://omarchy.org/themes/). Open the Omarchy menu (`Super + Alt + Space`), pick **Install > Style >
+It's in Omarchy's [theme gallery](https://omarchy.org/themes/). Open the Omarchy menu, pick **Install > Style >
 Theme** and paste this address:
 
 ```

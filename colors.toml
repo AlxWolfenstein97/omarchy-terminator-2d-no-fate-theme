@@ -1,9 +1,9 @@
 mode = "dark"
 
-# NO FATE pack — T-800 eye red + plasma cyan on midnight Skynet void.
+# NO FATE pack — T-800 HUD red + Sarah's HUD blue on midnight Skynet void.
 # Loud accent for Limine / borders; pastel ANSI + lifted darker_background
 # for OmaVT/TTY (same slot split as Doom Eternal / Asphalt / HEV / Caged / KI / MGR / Stanley / SF6).
-accent = "#FF1A1A"
+accent = "#FE3531"
 selection = "#5A2938"
 muted = "#6A6878"
 
@@ -17,22 +17,22 @@ dark_foreground = "#6A6878"
 light_foreground = "#C0C4D0"
 bright_foreground = "#FFFFFF"
 
-hyprland_active_border = "rgba(FF1A1Aee) rgba(4EC8FFee) 45deg"
+hyprland_active_border = "rgba(FE3531ee) rgba(57A1FEee) 45deg"
 hyprland_inactive_border = "rgba(34425Faa)"
 
-red = "#F97B86"
-yellow = "#FBE48C"
-orange = "#FC9F64"
-green = "#85D893"
+red = "#FF6E6B"
+yellow = "#FEF04A"
+orange = "#FE8A48"
+green = "#3BE673"
 cyan = "#4EC8FF"
-blue = "#6F9EED"
-magenta = "#F192CC"
+blue = "#57A1FE"
+magenta = "#EE82FC"
 brown = "#8A5A48"
 
-bright_red = "#FA9E9E"
-bright_yellow = "#FCF0AD"
-bright_green = "#A2E4AF"
+bright_red = "#FF9694"
+bright_yellow = "#FEF587"
+bright_green = "#74EE9B"
 bright_cyan = "#80E0FF"
-bright_blue = "#93B3F3"
-bright_magenta = "#F9B1D5"
+bright_blue = "#88BCFE"
+bright_magenta = "#F4A8FD"
 icon_mark = "#4EC8FF"

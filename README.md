@@ -5,8 +5,8 @@ Based on the movie. We hacked into Skynet for a bit, pulled the palette, tiled
 the windows, and got out before Judgment Day noticed. John should be able to
 destroy it in the future. Hopefully. For now we listen to Featurecast on our
 hypr systems through cliamp while we tile everything. What if your desktop
-matched Bitmap Bureau’s *Terminator 2D: NO FATE* **T-800 eye red → plasma
-cyan** on a midnight Skynet void instead of another flat dark mode? Same dual-accent border trick as Asphalt, HEV, Galuga, CS, Cyber Shadow, Doom 2016, Eternal, Caged, KI, Rising, Stanley, SF6 & USFIV —
+matched Bitmap Bureau’s *Terminator 2D: NO FATE* **T-800 HUD red → Sarah's HUD
+blue** on a midnight Skynet void instead of another flat dark mode? Same dual-accent border trick as Asphalt, HEV, Galuga, CS, Cyber Shadow, Doom 2016, Eternal, Caged, KI, Rising, Stanley, SF6 & USFIV —
 different timeline. No fate but what we rice.
 
 Arcade run-and-gun theme for [Omarchy](https://omarchy.org/). Inspired by the
@@ -52,11 +52,11 @@ Coming back to it later? Pick **Terminator 2D: NO FATE** in **Appearance > Theme
 **Appearance > Background**, or `omarchy theme bg next`.
 
 Each wallpaper but the last starts with a short intro clip: the picture
-brightens in from dark and drifts into place. The first one also has a slow
-loop. I'm mostly blind, so they look
-cool to me, but a well-sighted person might fairly call them trash. If that's
-you: swap in your own, or turn intros off with
-`omarchy theme bg intro disable`.
+brightens in from dark and settles into place. The first one also has a calm
+loop, where the picture stays still and its lights slowly breathe.
+I'm mostly blind, so they look cool to me, but a well-sighted person might
+fairly call them trash. If that's you: swap in your own, or turn intros off
+with `omarchy theme bg intro disable`.
 
 **The last wall** is the same OMARCHY wordmark wall Omarchy's own stock themes
 ship as `omarchy.webp` (Catppuccin's, for example): Omarchy's `logo.svg` in
@@ -129,12 +129,6 @@ omarchy plugin add https://github.com/AlxWolfenstein97/omaweb.git --enable --yes
 
 Each plugin's README covers installing and removing it on its own.
 
-Someone else's plugin, gladly:
-
-- **[OMCP](https://github.com/btsouth/omarchy-omcp):** an MCP desktop bridge
-  that lets an AI agent switch themes, arrange windows and take screenshots,
-  which is how this theme gets checked and shot.
-
 Browse more on the [Omarchy plugin marketplace](https://plugins.omarchy.org/),
 or see [just mine](https://plugins.omarchy.org/?author=AlxWolfenstein97#catalog), hearts and all.
 
@@ -167,7 +161,7 @@ path.
 ## Taste
 
 Colors and contrast are tuned for what I like to look at — loud red, cold
-void, cyan when the plasma hits. If they feel wrong for you, fork and retune
+void, blue when Sarah's on. If they feel wrong for you, fork and retune
 `colors.toml` without guilt. There is no fate but what we hex.
 
 ## Good to know
@@ -216,6 +210,33 @@ Intros live in `backgrounds/intros/<wallpaper-stem>.mp4` and play when you
 switch to the theme or to that wallpaper. The loop lives in
 `backgrounds/loops/<wallpaper-stem>.mp4` and plays after the intro (not on
 battery, with animations off, or in a virtual machine).
+
+### Where the colors come from
+
+The main ones are measured on the game's own screenshots, menus and HUD
+where there is one:
+
+| Color | Where it's from |
+|-------|-----------------|
+| `accent` `#FE3531` | The T-800's red HUD, as measured |
+| `blue` `#57A1FE` | Sarah's blue HUD, as measured; the second border color |
+| `green` `#3BE673` | John's green HUD (`#00E54B`), a touch calmer |
+| `magenta` `#EE82FC` | Plasma fire (`#E832FE`), lifted to read as text |
+| `yellow` `#FEF04A` | The engine gauge |
+| `background` `#121722` | From the first version |
+
+The rest is tuned to sit with those and stay readable.
+
+### The clips and wallpapers
+
+No health bars, scores or menus in any wallpaper: that's the rule for this
+whole series. The first one is cropped from the game's wide banner art so it fills the screen. The scenes are Steam profile backgrounds, which are made very dark; here they are cropped and brightened so you can see them. Where each one is from is in the
+[credits](#credits--legal-ish).
+
+A small script of mine renders the clips. An intro ends on the exact
+wallpaper, so nothing jumps when it stops, and a loop starts and ends on it
+too. In the loop the picture itself never moves, only light does. Omarchy's own
+Catppuccin clips set the bar for calm.
 
 </details>
 

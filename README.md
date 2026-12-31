@@ -60,6 +60,7 @@ Coming back to it later? Pick **Terminator 2D: NO FATE** in **Appearance > Theme
 | 4 | Pescadero hospital |
 | 5 | The Skynet facility |
 | 6 | The concrete channel |
+| logo | `omarchy-styled.webp`: the OMARCHY wordmark in chrome, with a red eye in the O |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
 Each wallpaper but the last starts with a short intro clip: a machine scans

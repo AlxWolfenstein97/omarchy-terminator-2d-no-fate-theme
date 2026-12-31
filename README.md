@@ -64,7 +64,8 @@ Coming back to it later? Pick **Terminator 2D: NO FATE** in **Appearance > Theme
 
 Each wallpaper but the last starts with a short intro clip: the picture
 brightens in from dark and settles into place. The first one also has a calm
-loop, where the picture stays still and its lights slowly breathe.
+loop, where the picture stays still
+while the Terminator's red eyes dim and flare.
 I'm mostly blind, so they look cool to me, but a well-sighted person might
 fairly call them trash. If that's you: swap in your own, or turn intros off
 with `omarchy theme bg intro disable`.

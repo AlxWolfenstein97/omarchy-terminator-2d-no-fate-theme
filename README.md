@@ -62,10 +62,10 @@ Coming back to it later? Pick **Terminator 2D: NO FATE** in **Appearance > Theme
 | 6 | The concrete channel |
 | last | `omarchy.webp`: the OMARCHY wordmark in the theme's accent |
 
-Each wallpaper but the last starts with a short intro clip: the picture
-brightens in from dark and settles into place. The first one also has a calm
-loop, where the picture stays still
-while the Terminator's red eyes dim and flare.
+Each wallpaper but the last starts with a short intro clip: a machine scans
+the picture in red, then a second pass brings the color. The first one also
+has a calm loop, where the picture stays still while the Terminator's red eyes
+dim and flare.
 I'm mostly blind, so they look cool to me, but a well-sighted person might
 fairly call them trash. If that's you: swap in your own, or turn intros off
 with `omarchy theme bg intro disable`.
@@ -250,8 +250,8 @@ whole series. The first one is cropped from the game's wide banner art so it fil
 
 A small script of mine renders the clips. An intro ends on the exact
 wallpaper, so nothing jumps when it stops, and a loop starts and ends on it
-too. In the loop the picture itself never moves, only light does. Omarchy's own
-Catppuccin clips set the bar for calm.
+too. In the loop the picture itself never moves, only light does. The idea of
+building the picture out of the dark comes from Omarchy's own Catppuccin clips.
 
 </details>
 
